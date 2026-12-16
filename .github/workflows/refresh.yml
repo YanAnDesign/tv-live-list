@@ -1,12 +1,22 @@
 name: refresh
 
 on:
+  # 每 6 小时一次（UTC 分钟 17，避开整点排队高峰）
   schedule:
     - cron: '17 */6 * * *'
+  # 手动触发：仓库页 → Actions → refresh → Run workflow
   workflow_dispatch:
+  # 改了生成器或频道表就自动跑一次自检。
+  # 只在脚本/清单变更时触发，机器人只写产物文件，因此不会形成循环。
+  push:
+    paths:
+      - 'refresh.mjs'
+      - 'channels.json'
+      - '.github/workflows/refresh.yml'
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: refresh
@@ -22,29 +32,75 @@ jobs:
         with:
           node-version: '22'
 
+      # 即使有频道拿不到也要继续往下走：兜底列表必须照常提交
       - name: 生成列表
+        id: gen
+        continue-on-error: true
         run: node refresh.mjs
 
+      # status.json 带时间戳，每次都会变 → 每次都有提交。
+      # 这同时是心跳：GitHub 会停用连续 60 天无提交仓库的定时任务。
       - name: 提交变更
-        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
-            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "refresh: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             git push
-            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
+      # jsDelivr 会缓存文件，提交后主动清一次，避免国内读到旧列表
       - name: 刷新 jsDelivr 缓存
-        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
         run: |
           for f in live.txt status.json tvbox.json live.m3u; do
             echo "purge $f"
             curl -sS --max-time 30 "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" || true
             echo
           done
+
+      - name: 写入运行摘要
+        if: always()
+        run: |
+          node -e '
+            const s = require("./status.json");
+            const bad = s.channels.filter(c => c.state === "fail").map(c => c.id).join(", ") || "无";
+            console.log("| 项目 | 数值 |");
+            console.log("| --- | --- |");
+            console.log("| 时间 | " + s.updatedAt + " |");
+            console.log("| 到位 | " + (s.channels.length - s.fail) + " / " + s.total + " |");
+            console.log("| 沿用 | " + s.kept + " |");
+            console.log("| 新取 | " + s.ok + " |");
+            console.log("| 兜底 | " + s.cached + " |");
+            console.log("| 失败 | " + s.fail + " (" + bad + ") |");
+            console.log("| 清晰度 | " + s.br + " |");
+          ' >> "$GITHUB_STEP_SUMMARY" || true
+
+      # 有频道彻底拿不到时：提交已完成，然后报红 + 开 issue，让人能看见
+      - name: 失败告警
+        if: steps.gen.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node -e '
+            const s = require("./status.json");
+            const bad = s.channels.filter(c => c.state === "fail");
+            console.log("## 刷新失败");
+            console.log("");
+            console.log("时间：" + s.updatedAt);
+            console.log("失败频道：" + (bad.map(c => c.id + " " + c.name).join("、") || "未知"));
+            console.log("");
+            console.log("其余频道已正常提交，兜底列表未被清空。");
+            console.log("排查：看完 status.json 逐台状态后，本地 node refresh.mjs 复现。");
+          ' > /tmp/alert.md
+          cat /tmp/alert.md >> "$GITHUB_STEP_SUMMARY"
+
+          if gh issue list --repo "$GITHUB_REPOSITORY" --state open --search '[告警] 直播源 in:title' --limit 1 | grep -q .; then
+            echo "已有未关闭的告警 issue，本次不重复创建"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "[告警] 直播源刷新失败 $(date -u +%F)" --body-file /tmp/alert.md || true
+          fi
+          exit 1
