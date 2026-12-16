@@ -3,8 +3,6 @@ CCTV-1 综合,https://ldncctvwbcdbyte.volcfcdn.com/ldncctvwbcd/cdrmldcctv1_1/ind
 CCTV-2 财经,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?BR=td
 CCTV-3 综艺,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv3_1/index.m3u8?BR=td
 CCTV-4 中文国际,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8?BR=td
-CCTV-5 体育,https://ldcctvwbcdbyte.volcfcdn.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8?BR=td
-CCTV-5+ 体育赛事,https://ldcctvwbcdbyte.volcfcdn.com/ldcctvwbcd/cdrmldcctv5plus_1/index.m3u8?BR=td
 CCTV-6 电影,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?BR=td
 CCTV-7 国防军事,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?BR=td
 CCTV-8 电视剧,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?BR=td
@@ -15,5 +13,4 @@ CCTV-12 社会与法,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv
 CCTV-13 新闻,https://ldncctvwbcdbyte.volcfcdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td
 CCTV-14 少儿,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv14_1/index.m3u8?BR=td
 CCTV-15 音乐,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?BR=td
-CCTV-16 奥林匹克,https://ldcctvwbcdbyte.volcfcdn.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8?BR=td
 CCTV-17 农业农村,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?BR=td
