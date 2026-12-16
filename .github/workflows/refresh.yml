@@ -28,13 +28,25 @@ jobs:
         run: node refresh.mjs
 
       - name: 提交变更
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "refresh: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: 刷新 jsDelivr 缓存
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          for f in live.txt status.json tvbox.json live.m3u; do
+            echo "purge $f"
+            curl -sS --max-time 30 "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" || true
+            echo
+          done
