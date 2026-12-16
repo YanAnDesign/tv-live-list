@@ -25,8 +25,9 @@ const UA =
 const BR = process.env.CCTV_BR || 'td';
 const CONCURRENCY = Number(process.env.CCTV_CONCURRENCY || 5);
 const TIMEOUT = Number(process.env.CCTV_TIMEOUT || 8000);
+// 国内可用的 jsDelivr 镜像：cdn.jsdelivr.net 会被 RST，fastly 子域正常
 const BASE_URL = (
-  process.env.CCTV_BASE_URL || 'https://cdn.jsdelivr.net/gh/YanAnDesign/tv-live-list@main'
+  process.env.CCTV_BASE_URL || 'https://fastly.jsdelivr.net/gh/YanAnDesign/tv-live-list@main'
 ).replace(/\/$/, '');
 
 // 同一路流的多个 CDN 出口，顺序即优先级
