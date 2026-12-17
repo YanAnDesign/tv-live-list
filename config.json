@@ -1,0 +1,13 @@
+{
+  "sites": [],
+  "parses": [],
+  "flags": [],
+  "lives": [
+    {
+      "name": "央视自建源",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/YanAnDesign/tv-live-list/live.txt",
+      "playerType": 1
+    }
+  ]
+}
