@@ -12,10 +12,22 @@
   ],
   "lives": [
     {
-      "name": "央视自建源",
+      "name": "央视720P",
       "type": 0,
       "url": "https://fastly.jsdelivr.net/gh/YanAnDesign/tv-live-list/live.txt",
       "playerType": 1
+    },
+    {
+      "name": "央视标清480P",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/YanAnDesign/tv-live-list/live-480.txt",
+      "playerType": 1
+    },
+    {
+      "name": "央视720P·EXO",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/YanAnDesign/tv-live-list/live.txt",
+      "playerType": 2
     }
   ],
   "parses": [],
