@@ -12,7 +12,7 @@ CCTV-9 纪录,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv9_1/inde
 CCTV-10 科教,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?BR=td
 CCTV-11 戏曲,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8?BR=td
 CCTV-12 社会与法,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?BR=td
-CCTV-13 新闻,https://ldncctvwbcdbyte.volcfcdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td
+CCTV-13 新闻,https://ldncctvwbcdbd.a.bdydns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td
 CCTV-14 少儿,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv14_1/index.m3u8?BR=td
 CCTV-15 音乐,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?BR=td
 CCTV-16 奥林匹克,https://ldcctvwbcdbyte.volcfcdn.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8?BR=td
