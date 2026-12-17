@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T13:38:19.653Z",
+  "updatedAt": "2026-12-17T00:10:20.298Z",
   "br": "td",
   "total": 18,
-  "ok": 3,
-  "kept": 12,
+  "ok": 1,
+  "kept": 14,
   "cached": 3,
   "fail": 0,
   "channels": [
@@ -52,7 +52,7 @@
     {
       "id": "cctv6",
       "name": "CCTV-6 电影",
-      "state": "ok",
+      "state": "kept",
       "host": "ldocctvwbcdbyte.volcfcdn.com",
       "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?BR=td"
     },
@@ -94,7 +94,7 @@
     {
       "id": "cctv12",
       "name": "CCTV-12 社会与法",
-      "state": "ok",
+      "state": "kept",
       "host": "ldocctvwbcdbyte.volcfcdn.com",
       "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?BR=td"
     },
