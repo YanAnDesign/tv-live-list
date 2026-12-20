@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T21:23:57.756Z",
+  "updatedAt": "2026-12-20T05:08:40.439Z",
   "br": "td",
   "total": 18,
-  "ok": 1,
-  "kept": 14,
+  "ok": 0,
+  "kept": 15,
   "cached": 3,
   "fail": 0,
   "channels": [
@@ -94,7 +94,7 @@
     {
       "id": "cctv12",
       "name": "CCTV-12 社会与法",
-      "state": "ok",
+      "state": "kept",
       "host": "ldocctvwbcdbyte.volcfcdn.com",
       "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?BR=td"
     },
