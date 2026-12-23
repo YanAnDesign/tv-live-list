@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T13:54:42.724Z",
+  "updatedAt": "2026-12-23T23:02:46.034Z",
   "br": "td",
   "total": 18,
-  "ok": 2,
-  "kept": 13,
+  "ok": 3,
+  "kept": 12,
   "cached": 3,
   "fail": 0,
   "channels": [
@@ -24,7 +24,7 @@
     {
       "id": "cctv3",
       "name": "CCTV-3 综艺",
-      "state": "kept",
+      "state": "ok",
       "host": "ldocctvwbcdks.v.kcdnvip.com",
       "url": "https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv3_1/index.m3u8?BR=td"
     },
@@ -59,7 +59,7 @@
     {
       "id": "cctv7",
       "name": "CCTV-7 国防军事",
-      "state": "ok",
+      "state": "kept",
       "host": "ldocctvwbcdks.v.kcdnvip.com",
       "url": "https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?BR=td"
     },
@@ -101,9 +101,9 @@
     {
       "id": "cctv13",
       "name": "CCTV-13 新闻",
-      "state": "kept",
-      "host": "ldncctvwbcdbd.a.bdydns.com",
-      "url": "https://ldncctvwbcdbd.a.bdydns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td"
+      "state": "ok",
+      "host": "ldncctvwbcdbyte.volcfcdn.com",
+      "url": "https://ldncctvwbcdbyte.volcfcdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td"
     },
     {
       "id": "cctv14",
