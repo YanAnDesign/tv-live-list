@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T06:07:06.023Z",
+  "updatedAt": "2026-12-23T13:54:42.724Z",
   "br": "td",
   "total": 18,
-  "ok": 0,
-  "kept": 15,
+  "ok": 2,
+  "kept": 13,
   "cached": 3,
   "fail": 0,
   "channels": [
@@ -17,9 +17,9 @@
     {
       "id": "cctv2",
       "name": "CCTV-2 财经",
-      "state": "kept",
-      "host": "ldocctvwbcdbd.a.bdydns.com",
-      "url": "https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?BR=td"
+      "state": "ok",
+      "host": "ldocctvwbcdks.v.kcdnvip.com",
+      "url": "https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?BR=td"
     },
     {
       "id": "cctv3",
@@ -59,9 +59,9 @@
     {
       "id": "cctv7",
       "name": "CCTV-7 国防军事",
-      "state": "kept",
-      "host": "ldocctvwbcdbd.a.bdydns.com",
-      "url": "https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?BR=td"
+      "state": "ok",
+      "host": "ldocctvwbcdks.v.kcdnvip.com",
+      "url": "https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?BR=td"
     },
     {
       "id": "cctv8",
