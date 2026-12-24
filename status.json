@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T06:13:00.108Z",
+  "updatedAt": "2026-12-24T13:59:12.359Z",
   "br": "td",
   "total": 18,
-  "ok": 0,
-  "kept": 15,
+  "ok": 1,
+  "kept": 14,
   "cached": 3,
   "fail": 0,
   "channels": [
@@ -101,7 +101,7 @@
     {
       "id": "cctv13",
       "name": "CCTV-13 新闻",
-      "state": "kept",
+      "state": "ok",
       "host": "ldncctvwbcdbyte.volcfcdn.com",
       "url": "https://ldncctvwbcdbyte.volcfcdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td"
     },
