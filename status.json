@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-29T20:00:54.391Z",
+  "updatedAt": "2026-12-30T06:37:38.137Z",
   "br": "td",
   "total": 18,
-  "ok": 0,
-  "kept": 15,
+  "ok": 4,
+  "kept": 11,
   "cached": 3,
   "fail": 0,
   "channels": [
     {
       "id": "cctv1",
       "name": "CCTV-1 综合",
-      "state": "kept",
-      "host": "ldncctvwbcdbyte.volcfcdn.com",
-      "url": "https://ldncctvwbcdbyte.volcfcdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8?BR=td"
+      "state": "ok",
+      "host": "ldncctvwbcdbd.a.bdydns.com",
+      "url": "https://ldncctvwbcdbd.a.bdydns.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8?BR=td"
     },
     {
       "id": "cctv2",
@@ -31,7 +31,7 @@
     {
       "id": "cctv4",
       "name": "CCTV-4 中文国际",
-      "state": "kept",
+      "state": "ok",
       "host": "ldocctvwbcdks.v.kcdnvip.com",
       "url": "https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8?BR=td"
     },
@@ -52,9 +52,9 @@
     {
       "id": "cctv6",
       "name": "CCTV-6 电影",
-      "state": "kept",
-      "host": "ldocctvwbcdbyte.volcfcdn.com",
-      "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?BR=td"
+      "state": "ok",
+      "host": "ldocctvwbcdbd.a.bdydns.com",
+      "url": "https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?BR=td"
     },
     {
       "id": "cctv7",
@@ -94,9 +94,9 @@
     {
       "id": "cctv12",
       "name": "CCTV-12 社会与法",
-      "state": "kept",
-      "host": "ldocctvwbcdbyte.volcfcdn.com",
-      "url": "https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?BR=td"
+      "state": "ok",
+      "host": "ldocctvwbcdbd.a.bdydns.com",
+      "url": "https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?BR=td"
     },
     {
       "id": "cctv13",
